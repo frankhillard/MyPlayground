@@ -44,6 +44,16 @@ games:
     hostPort: 8084
     healthPath: /
 
+  - id: contraption-3d
+    title: Contraption 3D
+    description: Incredible Machine-like puzzle game in 3D.
+    git: https://github.com/frankhillard/incredible_machine_3D.git
+    ref: main
+    dockerfile: Dockerfile
+    containerPort: 8080
+    hostPort: 8085
+    healthPath: /
+
 # Repositories listed on the dev tab.
 dev:
   - id: ball-tracker
