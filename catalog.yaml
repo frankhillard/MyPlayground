@@ -54,6 +54,16 @@ games:
     hostPort: 8085
     healthPath: /
 
+  - id: regata
+    title: Regata
+    description: Sailing boat racing game.
+    git: https://github.com/frankhillard/regata.git
+    ref: main
+    dockerfile: Dockerfile
+    containerPort: 3000
+    hostPort: 8086
+    healthPath: /
+
 # Repositories listed on the dev tab.
 dev:
   - id: ball-tracker
